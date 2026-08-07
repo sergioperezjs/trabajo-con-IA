@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Dashboard - Inventario</title>
+
+
+
+<!-- Bootstrap -->
+
+<link 
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+
+
+<!-- Iconos -->
+
+<link 
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+<!-- NAVBAR -->
+
+
+<nav class="navbar navbar-dark bg-primary">
+
+
+<div class="container-fluid">
+
+
+<span class="navbar-brand">
+
+<i class="fa-solid fa-boxes-stacked"></i>
+
+Sistema Inventario
+
+</span>
+
+
+
+<div class="text-white">
+
+
+<span id="nombreUsuario"></span>
+
+
+<button 
+id="btnCerrar"
+class="btn btn-danger btn-sm ms-3">
+
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Salir
+
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</nav>
+
+
+
+
+
+
+
+
+<div class="container mt-4">
+
+
+
+
+
+<h3>
+
+Dashboard
+
+</h3>
+
+
+<p class="text-muted">
+
+Resumen general del inventario
+
+</p>
+
+
+
+
+
+
+
+<!-- TARJETAS -->
+
+
+<div class="row g-4 mt-3">
+
+
+
+
+
+<div class="col-md-4">
+
+
+<div class="card shadow border-0">
+
+
+<div class="card-body">
+
+
+<h6>
+
+Productos
+
+</h6>
+
+
+
+<h2 id="totalProductos">
+
+0
+
+</h2>
+
+
+
+<i class="fa-solid fa-box fa-2x text-primary"></i>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-md-4">
+
+
+<div class="card shadow border-0">
+
+
+<div class="card-body">
+
+
+<h6>
+
+Stock bajo
+
+</h6>
+
+
+
+<h2 id="stockBajo">
+
+0
+
+</h2>
+
+
+
+<i class="fa-solid fa-triangle-exclamation fa-2x text-danger"></i>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-md-4">
+
+
+<div class="card shadow border-0">
+
+
+<div class="card-body">
+
+
+<h6>
+
+Movimientos
+
+</h6>
+
+
+
+<h2 id="totalMovimientos">
+
+0
+
+</h2>
+
+
+
+<i class="fa-solid fa-arrow-right-arrow-left fa-2x text-success"></i>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- MENU -->
+
+
+<div class="row mt-5">
+
+
+
+
+
+<div class="col-md-4">
+
+
+<a href="productos.html" class="text-decoration-none">
+
+
+<div class="card shadow menu-card">
+
+
+<div class="card-body text-center">
+
+
+<i class="fa-solid fa-box fa-3x text-primary"></i>
+
+
+<h5 class="mt-3">
+
+Productos
+
+</h5>
+
+
+</div>
+
+
+</div>
+
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-md-4">
+
+
+<a href="movimientos.html" class="text-decoration-none">
+
+
+<div class="card shadow menu-card">
+
+
+<div class="card-body text-center">
+
+
+<i class="fa-solid fa-right-left fa-3x text-success"></i>
+
+
+<h5 class="mt-3">
+
+Movimientos
+
+</h5>
+
+
+</div>
+
+
+</div>
+
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="col-md-4" id="menuCategorias">
+
+
+<a href="categorias.html" class="text-decoration-none">
+
+
+<div class="card shadow menu-card">
+
+
+<div class="card-body text-center">
+
+
+<i class="fa-solid fa-layer-group fa-3x text-warning"></i>
+
+
+<h5 class="mt-3">
+
+Categorías
+
+</h5>
+
+
+</div>
+
+
+</div>
+
+
+</a>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- SweetAlert -->
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+
+<!-- JS -->
+
+
+<script src="js/storage.js"></script>
+
+
+<script src="js/app.js"></script>
+
+
+
+</body>
+
+
+</html>

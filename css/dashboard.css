@@ -1,0 +1,185 @@
+/*==================================================
+        SISTEMA DE INVENTARIO
+        DASHBOARD CSS
+==================================================*/
+
+
+
+body{
+
+    background:#f4f6f9;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+
+
+/* NAVBAR */
+
+
+.navbar{
+
+
+    padding:15px;
+
+
+}
+
+
+
+
+
+
+/* TARJETAS RESUMEN */
+
+
+.card{
+
+
+    border-radius:15px;
+
+
+}
+
+
+
+
+
+.card-body{
+
+
+    position:relative;
+
+
+}
+
+
+
+
+
+
+
+.card-body i{
+
+
+    position:absolute;
+
+
+    right:20px;
+
+
+    bottom:20px;
+
+
+}
+
+
+
+
+
+
+
+/* TITULOS */
+
+
+h3{
+
+
+    font-weight:700;
+
+
+}
+
+
+
+
+
+
+
+/* MENU PRINCIPAL */
+
+
+.menu-card{
+
+
+    transition:0.3s;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+.menu-card:hover{
+
+
+    transform:translateY(-8px);
+
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.15)!important;
+
+
+}
+
+
+
+
+
+.menu-card h5{
+
+
+    color:#333;
+
+
+    font-weight:bold;
+
+
+}
+
+
+
+
+
+
+
+/* BOTON SALIR */
+
+
+#btnCerrar{
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:768px){
+
+
+
+    .navbar-brand{
+
+
+        font-size:16px;
+
+
+    }
+
+
+
+}
